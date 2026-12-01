@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Recalls-Via-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Recalls-Via-MuseAi banner" />
+# Recalls-Via-MuseAi
+> Muse AI Recall — a personal food-recall assistant checking official U.S. notices against the products you buy.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 # Muse AI Recall
 
 > A personal food-recall assistant that checks official U.S. notices against the products and brands you actually buy.
