@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Recalls-Via-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Recalls-Via-MuseAi banner" />
 # Recalls-Via-MuseAi
 ![Recalls Via MuseAi hero banner](assets/hero.svg)
 > Muse AI Recall — a personal food-recall assistant checking official U.S. notices against the products you buy.
@@ -15,6 +14,14 @@
 > A personal food-recall assistant that checks official U.S. notices against the products and brands you actually buy.
 
 [![License: Proprietary](https://img.shields.io/badge/license-proprietary-17233d.svg)](LICENSE)
+
+## Diagrams
+
+![How Muse AI Recall is meant to work](images/how-it-works.png)
+
+![Narrow matching](images/match-rules.png)
+
+![What is in the package](images/repo-map.png)
 
 ## Why this exists
 
