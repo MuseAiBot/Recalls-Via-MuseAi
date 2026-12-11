@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Recalls-Via-MuseAi
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Recall — a personal food-recall assistant checking official U.S. notices against the products you buy."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Recalls-Via-MuseAi"
+url: "https://museaibot.github.io/Recalls-Via-MuseAi/"
+license: MIT
+keywords:
+  - food-recall
+  - muse-ai
+  - museai
+  - safety
+  - tracker
+  - museaiagent
+  - museaiagentic
+  - museaiagents
