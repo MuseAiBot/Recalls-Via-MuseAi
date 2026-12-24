@@ -1,6 +1,6 @@
 <div align="center">
 # Recalls-Via-MuseAi
-![Recalls Via MuseAi hero banner](assets/hero.svg)
+
 > Muse AI Recall — a personal food-recall assistant checking official U.S. notices against the products you buy.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
